@@ -1,0 +1,7 @@
+location
+Cat
+lat
+long
+norm_inc
+norm_dec
+Ma

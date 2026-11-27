@@ -58,7 +58,10 @@ def process(file_path):
             'ma_av': round(row['Ma'], 3),
             'alpha_95': 0,
             'rot_Angle': round(row['Rot'], 3),
-            'rot_Rate': round(row['Rot'] / row['Ma'], 3)
+            'rot_Rate': round(row['Rot'] / row['Ma'], 3),
+            'delta_rot': 0.0,
+            'delta_loc': 0.9,
+            'Value': 0
         }
         site_results.append(site_entry)
     return site_results
