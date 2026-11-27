@@ -1,5 +1,4 @@
 import pandas as pd
-import numpy as np
 import pmagpy.pmag as pmag
 import os
 from pathlib import Path
@@ -54,8 +53,11 @@ for fileName in fileNames:
     df['age_low'] = pd.to_numeric(df['age_low'], errors='coerce')
     df['dir_dec'] = pd.to_numeric(df['dir_dec'], errors='coerce')
     df['dir_inc'] = pd.to_numeric(df['dir_inc'], errors='coerce')
-    df['age_av'] = (df['age_low'] + df['age_high']) / 2.0
     df['dir_tilt_correction'] = pd.to_numeric(df['dir_tilt_correction'], errors='coerce')
+
+    df['age_av'] = (df['age_low'] + df['age_high']) / 2.0
+    # Track only post-accection volcanics
+    df = df[df['age_av'] <= 50.0]
 
     # Drop any rows with dir_dec or dir_inc not set
     df = df.dropna(subset=['dir_dec', 'dir_inc'])
