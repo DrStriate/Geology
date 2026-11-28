@@ -1,0 +1,7 @@
+filename,location,cat,lat,long,norm_dec,norm_inc,N,alpha_95,Rot,Ma
+Gemini,McDermitt,SRC, 42.0, -118.0,0,0,1,0,0,15.75
+Gemini,Owyhee-Humbolt,SRC, 42.0, -116.9,0,0,1,0,0,15.0 
+Gemini,Bruneau-Jarbidge,SRC, 42.6, -115.6,0,0,1,0,0,11.35
+Gemini,TwinFalls,SRC, 42.4, -114.7,0,0,1,0,0,9.5
+Gemini,Picabo,SRC, 43.2, -113.9,0,0,1,0,0,10.3
+Gemini,Heise,SRC, 43.6, -112.0,0,0,1,0,0,5.5

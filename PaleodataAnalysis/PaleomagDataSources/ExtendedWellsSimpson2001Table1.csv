@@ -1,0 +1,12 @@
+filename,location,cat,lat,long,norm_dec,norm_inc,N,alpha_95,Rot,Ma
+Magill_1982_Table_1_PO.csv,PO,CRB,  46.71, 239.53, 190.6, -51.0, 98, 0.0, 15, 16
+wells_1989_table4_grande_ronde_coast.csv,CRB,CRB, 45.7, 238.6, 23.5, 43.7, 96, 0.0, 23.5, 15.6
+gromme_1986_table1_pnw_paleomag.csv,EI,CR, 44.9, -123.7, 53, 1.3, 10, 0.0, 53.0, 45
+gromme_1986_table1_pnw_paleomag.csv,TV,CR, 45.6, -123.7, 45.3, 2.2, 32, 0.0, 45.3, 43
+gromme_1986_table1_pnw_paleomag.csv,TF,CR, 43.8, -123.8, 67.4, -3.6, 49, 0.0, 67.5, 49
+Gemini,McDermitt,SRC, 42.0, -118.0,0,0,1,0,0,15.75
+Gemini,Owyhee-Humbolt,SRC, 42.0, -116.9,0,0,1,0,0,15.0 
+Gemini,Bruneau-Jarbidge,SRC, 42.6, -115.6,0,0,1,0,0,11.35
+Gemini,TwinFalls,SRC, 42.4, 114.7,0,0,1,0,0,9.5
+Gemini,Picabo,SRC, 43.2, -113.9,0,0,1,0,0,10.3
+Gemini,Heise,SRC, 43.6, -112.0,0,0,1,0,0,5.5
