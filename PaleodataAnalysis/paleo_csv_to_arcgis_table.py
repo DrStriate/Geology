@@ -3,6 +3,7 @@ import pandas as pd
 import pmagpy.pmag as pmag
 import arcpy
 import csv
+import numpy as np
 from pathlib import Path
 from arcgis.features import GeoAccessor
 
@@ -59,9 +60,8 @@ def process(file_path):
             'alpha_95': 0,
             'rot_Angle': round(row['Rot'], 3),
             'rot_Rate': round(row['Rot'] / row['Ma'], 3),
-            'delta_rot': 0.0,
-            'delta_loc': 0.9,
-            'Value': 0
+            'delta_rot': np.nan,
+            'delta_loc': np.nan
         }
         site_results.append(site_entry)
     return site_results
