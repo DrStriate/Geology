@@ -1,3 +1,5 @@
+# Code for ArcGIS Calculate Field setup of Diff_Rot and Diff_Loc
+
 #Diff Rot
 # Rename YHS class ***
 #Expression
