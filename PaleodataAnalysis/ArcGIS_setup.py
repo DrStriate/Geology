@@ -3,7 +3,7 @@
 #Diff Rot
 # Rename YHS class ***
 #Expression
-calc_diff(!Processed_Paleo_Rotations.cat!, !Processed_Paleo_Rotations.rot_angle!, !OC_NA_Pole_Wells_Simpson_2001_w_vClass.Rot_Angle!)
+calc_diff(!Processed_Paleo_Rotations.cat!, !Processed_Paleo_Rotations.rot_angle!, !OC_NA_Pole_Wells_Simpson_2001_no_vClass.Rot_Angle!)
 
 #Code Block
 def calc_diff(cat, rot1, rot2):
@@ -21,8 +21,8 @@ haversine(
 !Processed_Paleo_Rotations.cat!,
 !Processed_Paleo_Rotations.lat!,
 !Processed_Paleo_Rotations.long!,
-!OC_NA_Pole_Wells_Simpson_2001_w_vClass.lat!,
-!OC_NA_Pole_Wells_Simpson_2001_w_vClass.long!)
+!GPS_w_vClass.lat!,
+!GPS_w_vClass.long!)
 
 #Code Block
 import math
